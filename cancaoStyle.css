@@ -1,55 +1,44 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
 * {
+  font-family: "Nunito", sans-serif;
   margin: 0;
   padding: 0;
 }
 
 body {
   background-color: bisque;
+}
+
+#poema {
+  margin-top: 50px;
+  /* width: 25vw; */
+}
+
+#box {
   display: flex;
-  justify-content: flex-start;
-  flex-direction: column;
   align-items: center;
-  height: 100vh;
-  width: 100dvw;
-  /* padding-top: 5px; */
-}
-
-#titulo {
-  text-align: center;
-  margin: 7vh;
-}
-
-#autor {
-  width: 100%;
-  text-align: right;
-  padding-right: 1120px;
-  margin-top: 40px;
-}
-
-.floresta {
-  position: absolute;
-  top: 550px;
-  right: 110px;
-  width: 100px;
-}
-
-.estrela {
-  position: absolute;
-  top: 100px;
-  right: 200px;
-  width: 140px;
-}
-
-.palmeira {
-  position: absolute;
-  top: 90px;
-  left: 110px;
-  width: 400px;
 }
 
 .passaro {
-  position: absolute;
-  top: 550px;
-  right: 380px;
+  top: 200px;
+  margin-left: 80px;
+  width: 120px;
+}
+
+.estrela {
+  margin-top: 200px;
+  margin-left: 150px;
+  width: 100px;
+}
+
+.floresta {
+  margin-top: -300px;
+  margin-left: 150px;
+  width: 100px;
+}
+.palmeira {
+  margin-top: 50px;
+  margin-left: 150px;
   width: 100px;
 }
